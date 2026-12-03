@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moteesh Annadanam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE a clean, confident personal portfolio
+   IDEA a printed results sheet: big type, crisp rules, each win a scene with its own photos
+   PICTURE the portrait beside the headline figures, plus a running strip of real event photos
+   COLOUR white ground, near-black ink, one electric blue #1f4bff, cool grey panels
+   TYPE Anton for titles and big figures, Inter for text
+   LAYOUT laptop: giant name across, portrait left and story right, strip below; phone: name, portrait, story, strip */
+:root{color-scheme:light;--bg:#ffffff;--ink:#0d0f14;--ink2:#3a3f4b;--mute:#5d6472;--line:#e3e6ec;--red:#1f4bff;--card:#ffffff;--soft:#f4f6fa}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.big{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;line-height:1.05;letter-spacing:.005em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+h3{font-size:clamp(26px,3.4vw,36px)}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:12px max(5vw,16px)}
+nav .me{font-family:Anton,Impact,sans-serif;font-size:22px;text-decoration:none;margin-right:auto}
+nav .me b{color:var(--red);font-weight:400}
+nav a.l{text-decoration:none;color:var(--mute);font-size:15px;padding:8px 0}
+nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.hero{padding-top:clamp(28px,4vw,56px);padding-bottom:0}
+.name{font-size:clamp(46px,8.2vw,118px);line-height:.95;letter-spacing:.01em;text-transform:uppercase;display:flex;flex-wrap:wrap;column-gap:.22em;align-items:baseline}
+.name .o{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.name .dot{color:var(--red);margin-left:-.2em}
+.role{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:16px;color:var(--mute);font-size:15px}
+.role b{color:var(--ink);font-weight:500}
+.role i{width:40px;height:3px;background:var(--red);display:inline-block}
+.head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);margin-top:clamp(24px,3vw,40px);align-items:stretch}
+.still{position:relative;border-radius:10px;overflow:hidden;box-shadow:12px 12px 0 var(--red)}
+.still img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%}
+.story{display:flex;flex-direction:column;gap:22px;justify-content:center}
+.tag{font-size:clamp(19px,2vw,24px);line-height:1.4;font-weight:500;max-width:34ch;margin:0}
+.tag em{font-style:normal;color:var(--red)}
+.meta{color:var(--mute);margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.stat{background:var(--bg);padding:16px 18px}
+.stat .big{font-size:clamp(36px,4vw,52px);display:block;color:var(--ink);white-space:nowrap}
+.stat .big small{font-size:.5em;color:var(--red)}
+.stat span{color:var(--mute);font-size:14px;line-height:1.35;display:block}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1px solid var(--ink);border-radius:999px;text-decoration:none;font-weight:500}
+.btn.fill{background:var(--red);border-color:var(--red);color:#fff}
+.btn:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.strip{margin-top:clamp(40px,5vw,72px);overflow:hidden;border-block:1px solid var(--line);padding:16px 0;background:var(--soft)}
+.reel{display:flex;gap:12px;width:max-content;animation:roll 70s linear infinite}
+.strip:hover .reel{animation-play-state:paused}
+.reel img{height:clamp(120px,16vw,190px);width:auto;border-radius:6px}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.reel{animation:none}html{scroll-behavior:auto}}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 32px;margin-bottom:clamp(24px,3vw,40px)}
+.sec-head p{color:var(--mute);margin:0;max-width:52ch}
+.scene{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(20px,3.5vw,48px);padding:clamp(28px,3.5vw,44px) 0;border-top:1px solid var(--line)}
+.scene .when{color:var(--mute);font-size:15px;margin:0 0 6px}
+.scene .res{font-family:Anton,Impact,sans-serif;font-size:clamp(46px,6vw,80px);line-height:1;color:var(--red);margin:14px 0 4px}
+.scene .of{color:var(--ink);font-weight:500;margin-bottom:14px}
+.scene .team{color:var(--mute);font-size:15px}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.gal button{flex:none;scroll-snap-align:start;padding:0;border:0;background:none;cursor:zoom-in;border-radius:4px;overflow:hidden}
+.gal img{height:clamp(220px,26vw,340px);width:auto;transition:transform .3s}
+.gal button:hover img{transform:scale(1.03)}
+.galnav{display:flex;gap:8px;margin-top:6px}
+.galnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.galnav button:hover{border-color:var(--ink)}
+.paper{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,3.5vw,48px);align-items:start}
+.paper .title{font-size:clamp(22px,2.4vw,28px);font-weight:700;line-height:1.3;margin:10px 0 14px}
+.paper figure{margin:0;display:grid;gap:10px}
+.paper figure button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:4px;overflow:hidden}
+.paper figcaption{color:var(--mute);font-size:14px}
+.doi{font-size:15px;color:var(--mute);overflow-wrap:anywhere}
+.doi a{color:var(--ink)}
+.alt{background:var(--soft)}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:clamp(20px,2.4vw,28px);display:flex;flex-direction:column;gap:10px}
+.proj .k{color:var(--red);font-weight:500;font-size:15px;margin:0}
+.proj ul{margin:0;padding-left:18px;color:var(--ink2)}
+.proj li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.chips span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--line);color:var(--ink2)}
+.two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,64px)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:16px;padding:20px 0;border-top:1px solid var(--line)}
+.tl .d{color:var(--mute);font-size:15px;white-space:nowrap}
+.tl h3{font-size:clamp(24px,2.6vw,30px)}
+.tl .at{font-weight:500;margin:4px 0 8px}
+.tl p{color:var(--ink2)}
+.skills h3{font-size:24px;margin:20px 0 10px}
+.skills h3:first-of-type{margin-top:0}
+.skills .chips span{font-size:15px;color:var(--ink);background:#fff;padding:6px 12px}
+footer.band{border-top:1px solid var(--line);padding-bottom:40px}
+.end{font-size:clamp(48px,9vw,128px);text-transform:uppercase;line-height:.95}
+.end span{color:var(--red)}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:16px;margin-top:32px}
+.contact div{border-top:2px solid var(--red);padding-top:12px}
+.contact .lbl{color:var(--mute);font-size:14px;display:block}
+.contact a{font-weight:500;overflow-wrap:anywhere}
+.small{color:var(--mute);font-size:13px;margin-top:40px}
+.film{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,3.5vw,48px);align-items:center}
+.film video{width:100%;aspect-ratio:16/9;background:#000;border-radius:10px;box-shadow:12px 12px 0 var(--red);display:block}
+.film .len{color:var(--red);font-weight:500;margin:10px 0 12px}
+@media(max-width:860px){.film{grid-template-columns:minmax(0,1fr)}}
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgba(0,0,0,.92)}
+dialog img{max-width:96vw;max-height:84vh;width:auto;height:auto;margin:0 auto;border-radius:4px}
+dialog .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px;color:#f2f2f2}
+dialog .bar span{font-size:14px;color:#b9bdc6}
+dialog .bar div{display:flex;gap:8px}
+dialog button{min-width:44px;height:44px;border-radius:22px;border:1px solid #444;background:#18181b;color:#f2f2f2;font-size:16px;cursor:pointer;padding:0 14px}
+@media(max-width:860px){.scene,.paper,.two{grid-template-columns:minmax(0,1fr)}.projects{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.name .o{-webkit-text-stroke-width:1.5px}.head{grid-template-columns:minmax(0,1fr)}.tl li{grid-template-columns:minmax(0,1fr);gap:4px}nav .wrap{gap:0 16px}nav .me{width:100%}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap">
+  <a class="me" href="#top">Moteesh <b>A</b></a>
+  <a class="l" href="#film">Film</a>
+  <a class="l" href="#wins">Wins</a>
+  <a class="l" href="#research">Research</a>
+  <a class="l" href="#projects">Projects</a>
+  <a class="l" href="#experience">Experience</a>
+  <a class="l" href="#contact">Contact</a>
+</div></nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <h1 class="name"><span>Moteesh</span><span class="o">Annadanam</span><span class="dot">.</span></h1>
+    <p class="role"><i></i><b>Software engineer</b>AI · Cybersecurity · Mobile · Bengaluru, India</p>
+    <div class="head">
+      <div class="still"><img src="img/me.jpg" alt="Portrait of Moteesh Annadanam" width="800" height="800"></div>
+      <div class="story">
+        <p class="tag">I'm a computer science engineer from Bengaluru, and I build <em>AI people can trust</em>: software that runs on the device, keeps private data private, and solves real problems, from banking security and medical reports to simulator software at HAL.</p>
+        <p class="meta">BE Computer Science, CMR Institute of Technology (2022–2026) · Ex-software engineering intern, Hindustan Aeronautics Limited · Managing Director, Sri Sai Ganesh Marketing</p>
+        <div class="stats">
+          <div class="stat"><span class="big">1<small>st</small></span><span>of 900+ teams, Recurzive V2 International Hackathon</span></div>
+          <div class="stat"><span class="big">SIH</span><span>Grand finalist, Smart India Hackathon 2025</span></div>
+          <div class="stat"><span class="big">Top 10</span><span>Canara Bank Cyber Suraksha, ranked 8th</span></div>
+          <div class="stat"><span class="big">IEEE</span><span>Co-author, IITCEE 2026</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn fill" href="#contact">Get in touch</a>
+          <a class="btn" href="https://github.com/MoteeshA">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/moteesh-annadanam-31a265273/">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="strip" aria-hidden="true"><div class="reel" id="reel"></div></div>
+</header>
+
+<main>
+<section class="band" id="film">
+  <div class="wrap film">
+    <div>
+      <h2>My year in one minute</h2>
+      <p class="len">A 55-second film, with sound and captions</p>
+      <p>Four hackathon finals, an IEEE paper and six months at Hindustan Aeronautics, in one short film.</p>
+    </div>
+    <video controls playsinline preload="metadata" poster="video/poster.jpg">
+      <source src="video/intro.mp4" type="video/mp4">
+    </video>
+  </div>
+</section>
+<section class="band" id="wins">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Four finals in one year</h2>
+      <p>All with Team SudoCode, from CMR Institute of Technology. Tap any photo to see it full size.</p>
+    </div>
+    <div id="scenes"></div>
+  </div>
+</section>
+
+<section class="band alt" id="research">
+  <div class="wrap paper">
+    <div>
+      <h2>Published in IEEE</h2>
+      <p class="title">Privacy-Aware AI, Health Report Interpretation, Large Language Models, Medical Summarization, Explainable AI</p>
+      <p>A framework that strips personally identifiable information out of medical reports before a large language model reads them, so patients get a plain-language summary without their private data leaving the pipeline.</p>
+      <p>I co-authored the paper with Ammar Khan and Nikhil Nainan, under the guidance of Prof. Ann Mathews at CMR Institute of Technology. I supported the experiments, refined the framework over several iterations and helped prepare the paper through peer review.</p>
+      <p class="doi">2026 International Conference on Intelligent and Innovative Technologies in Computing, Electrical and Electronics (IITCEE), Bangalore · DOI <a href="https://doi.org/10.1109/IITCEE67948.2026.11394282">10.1109/IITCEE67948.2026.11394282</a></p>
+    </div>
+    <figure>
+      <button type="button" data-g="paper" data-i="0"><img src="img/ieee-xplore.jpg" alt="The paper's page on IEEE Xplore" loading="lazy"></button>
+      <button type="button" data-g="paper" data-i="1"><img src="img/ieee-team.jpg" alt="The team at their first discussion about the paper" loading="lazy"></button>
+      <figcaption>The paper on IEEE Xplore, and the first discussion where the idea began.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Things I've built</h2>
+      <p>On-device AI, behavioural security, terrain intelligence and healthcare, mostly on Flutter, Python and PyTorch.</p>
+    </div>
+    <div class="projects" id="projlist"></div>
+  </div>
+</section>
+
+<section class="band alt" id="experience">
+  <div class="wrap two">
+    <div>
+      <h2 style="margin-bottom:20px">Experience and education</h2>
+      <ul class="tl">
+        <li><span class="d">Jan – Jun 2026</span><div><h3>Software Engineering Intern</h3><p class="at">Hindustan Aeronautics Limited (HAL), Bengaluru · on-site</p><p>Worked on simulator debrief and analysis software: implementing changes, and testing and debugging simulator workflows. Worked with engineers to turn requirements into software changes and resolve implementation issues.</p></div></li>
+        <li><span class="d">2019 – present</span><div><h3>Managing Director</h3><p class="at">Sri Sai Ganesh Marketing · self-employed</p><p>Running my own business since 2019, alongside my engineering degree.</p></div></li>
+        <li><span class="d">2022 – 2026</span><div><h3>BE, Computer Science and Engineering</h3><p class="at">CMR Institute of Technology, Bengaluru</p></div></li>
+      </ul>
+    </div>
+    <div class="skills">
+      <h2 style="margin-bottom:20px">Skills</h2>
+      <h3>Languages</h3><div class="chips" data-c="Python,C++,Java,JavaScript,SQL,Dart,Kotlin,C"></div>
+      <h3>AI and ML</h3><div class="chips" data-c="PyTorch,TensorFlow Lite,XGBoost,LLMs,VLMs,OpenAI API,NLP"></div>
+      <h3>Frameworks and tools</h3><div class="chips" data-c="Flutter,Android,Flask,FastAPI,REST APIs,SQLite,Git,Docker"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band" id="contact">
+  <div class="wrap">
+    <p class="end big">Let's build<br>the next one<span>.</span></p>
+    <div class="contact">
+      <div><span class="lbl">Email</span><a href="mailto:amoteesh@gmail.com">amoteesh@gmail.com</a></div>
+      <div><span class="lbl">GitHub</span><a href="https://github.com/MoteeshA">github.com/MoteeshA</a></div>
+      <div><span class="lbl">LinkedIn</span><a href="https://www.linkedin.com/in/moteesh-annadanam-31a265273/">linkedin.com/in/moteesh-annadanam-31a265273</a></div>
+      <div><span class="lbl">Based in</span>Bengaluru, Karnataka, India</div>
+    </div>
+    <p class="small">© 2026 Moteesh Annadanam. Photos from my LinkedIn posts.</p>
+  </div>
+</footer>
+
+<dialog id="lb" aria-label="Photo viewer">
+  <img id="lbimg" alt="">
+  <div class="bar"><span id="lbcap"></span><div><button type="button" id="lbp" aria-label="Previous photo">←</button><button type="button" id="lbn" aria-label="Next photo">→</button><button type="button" id="lbx">Close</button></div></div>
+</dialog>
+
+<script>
+{
+const S=[
+ {id:'sih',when:'8–9 December 2025 · VSSUT Burla, Odisha',name:'Smart India Hackathon 2025',res:'Grand finalist',of:'National final of one of India\'s largest student hackathons, run by the Ministry of Education and AICTE',
+  txt:'Cleared the internal round at CMRIT, was selected from thousands of teams across India, then presented the solution to ministry experts, industry mentors and national evaluators at the grand finale.',
+  team:'Team SudoCode: Moteesh A, Nikhil Nainan, Manya Singh, Swaraj Kumar Sahu, Pranav A K, R Sagar',
+  img:[['sih-4','Working through the night at the grand finale'],['sih-5','Team SudoCode with their certificates'],['sih-2','The team outside the VSSUT venue'],['sih-3','The SIH 2025 grand finale hall'],['sih-1','My SIH 2025 participant badge'],['sih-7','SIH 2025 grand finale participation certificate'],['sih-team','The team on being shortlisted for the finale'],['sih-6','The workstation at the finale']]},
+ {id:'rec',when:'3–4 September 2025 · Dayananda Sagar College of Engineering',name:'Recurzive V2 International Hackathon',res:'1st place',of:'Out of 900+ teams · ₹60,000 prize · one of only 3 winners',
+  txt:'A 24-hour international hackathon powered by CloudSEK. Team SudoCode built and pitched their solution to industry experts and took first place.',
+  team:'Team SudoCode: Moteesh A, Manya Singh, Swaraj Kumar Sahu, Nikhil Nainan',
+  img:[['rec-5','Receiving the first-place cheque on stage'],['rec-1','The team with the winner\'s cheque'],['rec-3','With the winner\'s cheque'],['rec-4','All the Recurzive V2 winners'],['rec-6','24 hours of coding in the hackathon hall'],['rec-7','Certificate of appreciation for Moteesh A'],['rec-2','Recurzive V2 participant badges']]},
+ {id:'can',when:'31 July 2025 · IISc Bangalore',name:'Canara Bank Cyber Suraksha Hackathon',res:'Top 10',of:'Ranked 8th of 4,000+ teams nationwide',
+  txt:'A national cybersecurity hackathon run by Canara Bank with the Indian Banks\' Association and the Department of Financial Services. After several rounds judged by IISc professors and Canara Bank experts, the team presented on stage at IISc.',
+  team:'Team SudoCode: Moteesh A, Manya Singh, Swaraj Kumar Sahu, Nikhil Nainan',
+  img:[['can-2','Team SudoCode on stage at the Suraksha finale'],['can-4','Presenting the solution at IISc'],['can-3','Pitching to the jury'],['can-6','Newspaper coverage of the grand finale'],['can-7','The national hackathon poster'],['can-5','Finalist awards and kit'],['can-1','My participant badge']]},
+ {id:'av',when:'17–18 May 2025 · Dayananda Sagar College of Engineering',name:'Aventus 3.0',res:'Top 12',of:'Finalist out of 650+ teams',
+  txt:'A 24-hour national-level hackathon run by DSCE\'s Department of AI and Machine Learning with Techmiya Solutions and the DERBI Foundation.',
+  team:'',
+  img:[['aventus','My Aventus 3.0 certificate']]}
+];
+const P=[
+ {n:'iKoo Assistant',k:'Finalist, iQOO Hackathon 2026',b:['Android assistant prototype that reads the screen\'s context and helps people act through intents and accessibility services.','Uses screenshot understanding, notifications and Usage Stats APIs, and explores local language and vision models to reduce reliance on the cloud.'],t:'Flutter,Kotlin,Android,LLMs,VLMs'},
+ {n:'PhishSafe',k:'Behavioural biometrics SDK',b:['Flutter SDK that turns taps, swipes and navigation patterns into a 0–100 trust score for banking sessions.','On-device TensorFlow Lite model flags suspicious behaviour and triggers extra authentication; a Flask dashboard shows sessions and anomalies.'],t:'Flutter,Flask,TensorFlow Lite'},
+ {n:'Field Recon',k:'AI terrain navigation',b:['PyTorch model trained on elevation, slope and terrain features to predict traversal paths for defence and disaster response.','Interactive 3D dashboard with waypoints, path previews and elevation data for exploring routes.'],t:'Python,PyTorch,Flask,Dash,GDAL,Three.js'},
+ {n:'HealthInsight',k:'Medical report interpreter',b:['Web app that extracts information from uploaded medical reports and detects anomalies with XGBoost.','Uses the OpenAI API to write plain-language summaries and recommendations.'],t:'Flask,SQLite,XGBoost,OpenAI API'}
+];
+const G={paper:[['ieee-xplore','The paper on IEEE Xplore'],['ieee-team','The first discussion about the paper']]};
+const chips=s=>s.split(',').map(x=>`<span>${x}</span>`).join('');
+const btn=(g,i,[f,a])=>`<button type="button" data-g="${g}" data-i="${i}"><img src="img/${f}.jpg" alt="${a}" loading="lazy"></button>`;
+document.getElementById('scenes').innerHTML=S.map(s=>{G[s.id]=s.img;return `<article class="scene">
+ <div><p class="when">${s.when}</p><h3>${s.name}</h3><p class="res">${s.res}</p><p class="of">${s.of}</p><p>${s.txt}</p>${s.team?`<p class="team">${s.team}</p>`:''}</div>
+ <div><div class="gal" id="g-${s.id}">${s.img.map((m,i)=>btn(s.id,i,m)).join('')}</div>${s.img.length>1?`<div class="galnav"><button type="button" data-s="${s.id}" data-d="-1" aria-label="Scroll photos left">←</button><button type="button" data-s="${s.id}" data-d="1" aria-label="Scroll photos right">→</button></div>`:''}</div></article>`}).join('');
+document.getElementById('projlist').innerHTML=P.map(p=>`<article class="proj"><h3>${p.n}</h3><p class="k">${p.k}</p><ul>${p.b.map(x=>`<li>${x}</li>`).join('')}</ul><div class="chips">${chips(p.t)}</div></article>`).join('');
+document.querySelectorAll('[data-c]').forEach(e=>e.innerHTML=chips(e.dataset.c));
+const reelImgs=['rec-5','sih-5','can-2','sih-2','rec-1','can-4','sih-4','rec-4','can-3','sih-team','rec-3','ieee-team'];
+const half=reelImgs.map(f=>`<img src="img/${f}.jpg" alt="" loading="lazy">`).join('');
+document.getElementById('reel').innerHTML=half+half;
+document.addEventListener('click',e=>{
+  const n=e.target.closest('[data-s]');
+  if(n){const g=document.getElementById('g-'+n.dataset.s);g.scrollBy({left:g.clientWidth*0.8*Number(n.dataset.d),behavior:'smooth'});return}
+  const b=e.target.closest('[data-g]');if(b)openLb(b.dataset.g,Number(b.dataset.i));
+});
+const lb=document.getElementById('lb'),li=document.getElementById('lbimg'),lc=document.getElementById('lbcap');
+let cg='',ci=0;
+function show(){const [f,a]=G[cg][ci];li.src=`img/${f}.jpg`;li.alt=a;lc.textContent=`${a} · ${ci+1} of ${G[cg].length}`}
+function openLb(g,i){cg=g;ci=i;show();if(lb.showModal)lb.showModal();else lb.setAttribute('open','')}
+function step(d){ci=(ci+d+G[cg].length)%G[cg].length;show()}
+document.getElementById('lbp').onclick=()=>step(-1);
+document.getElementById('lbn').onclick=()=>step(1);
+document.getElementById('lbx').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+document.addEventListener('keydown',e=>{if(!lb.open)return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+}
+</script>
+</body>
+</html>
